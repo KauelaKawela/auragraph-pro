@@ -21,7 +21,6 @@ AuraGraph Pro, karmaşık matematiksel fonksiyonları gerçek zamanlı olarak g�
   - **Dinamik Ölçekleme**: Zoom seviyesine göre boyutu ayarlanan akıllı işaretçiler.
   - **Karanlık/Aydınlık Mod**: Göz yorgunluğunu azaltan modern temalar.
 - **Profesyonel Dokumentasyon**:
-  - Standartlaştırılmış PDF Raporu oluşturma (Grafik + Denklemler).
   - Yüksek çözünürlüklü (HD) filigranlı görsel çıktısı.
 
 ## 🛠️ Teknik Altyapı
@@ -29,7 +28,6 @@ AuraGraph Pro, karmaşık matematiksel fonksiyonları gerçek zamanlı olarak g�
 - **Motor**: [Math.js](https://mathjs.org/) (Sembolik ve Nümerik hesaplama).
 - **Rendering**: HTML5 Canvas (Hızlı ve pürüzsüz grafik çizimi).
 - **İkonlar**: [Lucide Icons](https://lucide.dev/).
-- **Raporlama**: jsPDF & html2canvas.
 - **Tasarım**: Saf CSS (Glassmorphism & Modern UI).
 
 ## 🌍 Canlı Demo
