@@ -71,4 +71,4 @@ cd auragraph-pro
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Daha fazla bilgi için [LICENSE](LICENSE) dosyasına bakabilirsiniz.
 
 ---
-*Gelistiren: [Kullanıcı Adınız]*
+*Gelistiren: KauelaKawela*
